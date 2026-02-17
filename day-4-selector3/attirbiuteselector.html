@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        input[type]{
+            background-color: red;
+        }/*2.by exect value*/
+        input[type="password"]{
+            background-color: yellow;
+        }
+        /*3 target the word present inside anywhere in the attribute valur*/
+        a[href*="instagram"]{
+            color: rebeccapurple;
+        }
+        /* 4,the exect word is present inside anywhere in the attribute value*/
+        button[class~="btn"]{
+            background-color: aliceblue;
+            padding: 8px 10px;
+            font-size: 20px;
+            color: white;
+        }
+        .primary{
+            border: 2px solid blue;
+        }
+        /* ending with value*/
+        img[src$="jpg"]{
+            border: 2px solid blueviolet;
+        }
+
+        /*6. starting value*/
+        p[class^="first"]{
+            background-color: yellowgreen;
+        }
+
+        p[class^="second"]{
+            background-color: saddlebrown;
+        }
+        /*7. hypen value*/
+        p[class|="en"]{
+            border: 2px solid black;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>attritbute selector </h2>
+    <h2>input elements</h2>
+    <input type="text" placeholder="enter you name">
+    <br>
+    <input type="email" name="" id=""placeholder="enter you email">
+    <br>
+    <input type="password" name="" id=""placeholder="enter you passwrad">
+    <br>
+    <br>
+    <!--links-->
+    <a href="https://www.google.com"></a>    
+<a href="https://www.facebook.com"></a>
+<a href="https://www.instagram.com"></a>
+<!--button-->
+<button class="btn primary">primary</button>
+<button class="btn secondary">secondary</button>
+<br><br>
+<!--images-->
+<p class="first para">first paragraph</p>
+<p class="second para"> second paragraph</p>
+<br>
+<br>
+<p class="en-IN">namste india</p>
+<p class="en">hello</p>
+<p class="en-fr">bonjour</p>
+<p class="so-en">ciao</p>
+<p class="jp">konnichiwa</p>
+
+</body>
+</html>

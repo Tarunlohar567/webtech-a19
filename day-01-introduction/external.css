@@ -1,0 +1,18 @@
+.no{
+    height: 40px;
+    width: 40px;
+justify-content: center;
+align-items: center;
+}
+.noo{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border-top: 2px solid white;
+border-top: 2px dashed black;
+animation: nooo 1s ease-in 2s infinite;
+}
+@keyframes nooo{
+    from{transform:rotate(0deg)}
+    to{transform:rotate(360deg)}
+}

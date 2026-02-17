@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .book{
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(45deg, red, blue, pink ,yellow);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            perspective: 1500px;
+
+
+        }
+        .frontpage{
+            width: 30%;
+            height: 70%;
+            background-color: red ;
+            position: absolute;
+            transition: all 5s linear;
+            transform-origin: 0% 0%;
+            border-radius:20px ;
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHpJToYpMYYqfQdjPcep-1-Srx3ZQ5E3scjI2w3H7hv0tkAmjjCgxtgPU6lKfSq-ib7kHLL2cTGaLwVeDkNO8kT9I5hqeu6-BmF_MgpA&s=10);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+
+        }
+        .backpage{
+            width: 30%;
+            height: 70%;
+            background-color:green;
+            border-radius:20px ;
+
+            background-image: url(https://m.media-amazon.com/images/I/81zzU+Yf4FL._AC_UF894,1000_QL80_.jpg);
+
+             background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        .frontpage:hover{
+        transform:rotateY(-180deg);
+        
+
+        }
+    </style>
+</head>
+<body>
+    <div class="book">
+        <div class="frontpage"></div>
+        <div class="backpage"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    
+}
+#head{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
+.para{
+    height: 200px;
+    width: 200px;
+    margin: 50px;
+    border: 2px solid black;
+    background-color: red;
+    animation: tarun 2s ease-in 2s infinite;
+}
+@keyframes tarun{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

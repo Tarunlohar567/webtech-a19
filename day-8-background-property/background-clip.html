@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h1{
+            text-align: center;
+        }
+        .box{
+            width: 500px;
+            height: 100px;
+            border: 2px solid black;
+            margin: 20px;
+            color: orange;
+            font-size: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+        #box1{
+            background-color: aquamarine;
+            background-clip: border-box;
+        }
+        #box2{
+            background-color: aqua;
+            background-clip: padding-box;
+        }
+        #box3{
+            background-color: springgreen;
+            background-clip: content-box;
+
+        }
+        #box4{
+            background-color: red;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body>
+    <h1>background clip</h1>
+    <div class="box" id="box11"></div>
+    <div class="box" id="box12"></div>
+    <div class="box" id="box13"></div>
+    <div class="box" id="box14"></div>
+</body>
+</html>

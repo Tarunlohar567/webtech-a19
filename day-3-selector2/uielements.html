@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:enabled{
+            background-color: green;
+        }
+        input:disabled{
+            cursor: not-allowed;
+        }
+        input:checked{
+            accent-color: purple;
+        }
+        input[type="radio"]{
+            accent-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <h1>UI elements</h1>
+    <div>
+        <label for="">username</label>
+        <input type="text"placeholder="enter username">
+
+    </div>
+    <br>
+    <div>
+        <label for="">admin</label>
+        <input type="text" disabled="not allowed">
+    </div>
+    <br>
+    <div>
+            <input type="checkbox" name="" checked> i accept term and conditon
+        </label>
+    </div>
+</body>
+</html>
