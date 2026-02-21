@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --primary-color:#00C853;
+        }
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        body{
+            width: 100%;
+            height: 100vh;
+            background-color: #0A0A0A;
+            scroll-behavior: smooth;
+            
+        }
+        section{
+            width: 100%;
+            height: 68px;
+            display: flex;
+            position: absolute;
+            z-index: 1;
+            border-bottom: 1px solid #302d2d;
+            justify-content: center;
+            background-color: black;
+            box-shadow: rgba(3, 90, 3, 0.4) 0px 4px 100px 0px;
+            position: sticky;
+            top: 0px;
+            
+            
+            
+        }
+        header{
+            width: 78vw;
+            height: 68px;
+            border: 2px solid;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            border-bottom: 1px solid #302d2d;
+
+            
+
+            
+        }
+         header aside{
+            width: 9%;
+            height: 30px;
+            padding-bottom: 40px;
+        
+            
+        }
+         aside #color1{
+            font-size: 28px;
+            font-weight: 800;
+            color: white;
+            margin-right: -1px;
+            
+        }
+         aside #color2{
+            font-size: 28px;
+            font-weight: 800;
+            color:var(--primary-color);
+        }
+        nav{
+            width: 50%;
+            height: 100%;
+            
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        nav ul{
+            width: 80%;
+            height: 100%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        nav ul li{
+            list-style: none;
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: #AAAAAA; 
+            font-size: 17px;
+            font-weight: 600;
+        }
+        header nav button{
+            width: 25%;
+            height: 75%;
+            font-size: 17px;
+            border-radius: 8px;
+            background-color:var(--primary-color);
+            font-weight: 700;
+        }
+        nav ul li a:hover{
+            color: var(--primary-color);
+        }
+        main{
+            width: 100%;
+            height: calc( 100vh - 68px - 34px);
+            
+            position: relative;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: black;
+        }
+        article{
+            width: 40%;
+            height: calc( 100vh - 68px - 200px);
+            position: absolute;
+            
+            left: 140px;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: start;
+            text-align: start;
+            
+        
+        }
+        main aside{
+            width: 40%;
+            height: calc( 100vh - 68px - 200px);
+            position: absolute;
+            right: 130px;
+            
+        
+            
+            
+            
+        
+        }
+        img{
+            width: 100%;
+            height: 80%;
+            margin-top: 18px;
+            border-radius: 10px;
+            position: absolute;
+                        box-shadow: rgba(3, 90, 3, 0.4) 0px 4px 100px 0px;
+
+            
+        }
+        article button{
+            width: 50%;
+            height: 6%;
+            font-size: 17px;
+            font-weight: 800;
+            border-radius: 20px;
+            border: none;
+            border: 1px solid var(--primary-color);
+            background-color: black;
+            color: aliceblue;
+            
+        }
+        #top{
+            border: 1px solid var(--primary-color);
+            color: var(--primary-color);
+            width: 45%;
+            height: 9%;
+            margin-bottom: -16px;
+            font-size: 15px;
+            background-color: #0F2317;
+            
+        }
+        #next{
+            height: 16%;
+            width: 70%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        
+            
+        }
+        #down1{
+            width: 53%;
+            height: 100%;
+            background-color: var(--primary-color);
+            color: black;
+            border-radius: 8px;
+            margin-left: -8px;
+            transition: all 0.2s linear;
+        }
+        #down2{
+            width: 45%;
+            height: 100%;
+            background-color: black;
+            color: #AAAAAA;
+            border-radius: 8px;
+            border: 3px solid #AAAAAA;
+            transition: all 0.2s linear;
+
+            
+
+
+        }
+        article h1{
+            font-size: 50px;
+            font-weight: 900;
+            
+        }
+        article h3{
+            color: #888888;
+            font-weight: 500;
+            font-size: 18px;
+            
+        }
+        #white{
+            color: white;
+            
+        }
+        #green{
+            color: var(--primary-color);
+            
+            
+        }
+        footer{
+            width: 100%;
+            height: 124px;
+            background-color: var(--primary-color);
+            position: absolute;
+            bottom: -106px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        footer>h1{
+            font-size: 40px;
+            font-weight: 800;
+        }
+        
+        .plus{
+            
+            width: 13%;
+            height: 80%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .plus h1{
+            font-size: 32px;
+            font-weight: 800;
+        }
+        .plus p{
+            color: #00000099;
+        }
+        .section{
+            height: 1822px;
+            width: 98%;
+            display: flex;
+            flex-direction: column;
+            margin-left: 11px;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            top: 180px;
+            background-color: #0A0A0A;
+            
+            
+        }
+        .section h3{
+            height: 100px;
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 14px;
+            font-size: 15px;
+            
+        
+            
+            
+            
+        
+        }
+        .section h1{
+            font-size: 32px;
+            color: white;
+            margin-top: -15px;
+            margin-bottom: 25px;
+            
+        }
+        .fit-images{
+            height: 100%;
+            width: 100%;
+            
+            gap: 25px;
+            display: flex;
+            flex-wrap: wrap;
+            
+            justify-content: center;
+            align-items: center;
+        }
+        .one{
+            width: 25%;
+            height: 45%;
+            position: relative;
+            
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s linear ;
+
+            
+            
+            
+            
+
+        }
+        .fit-images-inside{
+            width: 100%;
+            height: 50%;
+            position: relative;
+           
+        
+        
+             
+            
+        }
+        .fe{
+            background-image: url(../asset/image-1.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            padding-bottom:-70px ;
+        }
+        .se{
+            background-image: url(../asset/image-2.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            padding-bottom:-70px ;
+        }
+        .th{
+            background-image: url(../asset/image-3.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            padding-bottom:-70px ;
+        }
+        .fo{
+            background-image: url(../asset/image-4.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            padding-bottom:-70px ;
+        }
+        .fi{
+            background-image: url(../asset/image-5.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            padding-bottom:-70px ;
+        }
+        .si{
+            background-image: url(../asset/image-6.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            padding-bottom:-70px ;
+        }
+        
+        
+        
+        
+        .text-inside{
+            width: 100%;
+            height: 50%;
+            position: absolute;
+            bottom: 0px;
+            position: relative;
+            right: 0px;
+            z-index: 0;
+            display: flex;
+            padding-left: 14px;
+            flex-direction: column;
+            justify-content: space-evenly;
+            background-color: #181818;
+            
+        }
+        .text-inside .left{
+            width: 28%;
+            height: 30%;
+            margin-left: 8px;
+            border-radius:4px ;
+            margin-top: 26px;
+        
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--primary-color);
+            background-color: #162A1E;
+            box-shadow: rgba(57, 226, 71, 0.2) 0px 2px 8px 0px;
+            
+        }
+        .text-inside h1{
+            font-size: 20px;
+            font-weight: 800;
+            margin-top: 10px;
+             margin-left: 8px;
+             color: white;
+        }
+        .text-inside p{
+            margin-top: -10px;
+             margin-left: 8px;
+             color:#AAAAAA
+        }
+        .text-inside h3{
+            font-size: 17px;
+            margin-top: 18px;
+             margin-left: 19px;
+             color: var(--primary-color);
+        }
+        .right{
+            position:absolute;
+            right: 17px;
+            width: 30%;
+            height: 20%;
+            bottom: 20px;
+            
+            
+            border-radius: 4px;
+            font-size: 15.5px;
+            font-weight: 700;
+            color:var(--primary-color);
+            background-color: #181818;
+            border: 1px solid var(--primary-color);
+        }
+        .next1{
+            width: 100%;
+            height: 1250px;
+            display: flex;
+            margin-top: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+        .next1-inner{
+            width: 100%;
+            height:100%;
+        
+            display: flex;
+            justify-content: start;
+            background-color: #111111;
+            align-items: end;
+            position: relative;
+            
+        }
+        .next1-inside{
+            width: 40%;
+            height: 80%;
+            
+            position: relative;
+            position: absolute;
+            left: 160px;
+            top: 60px;
+            
+            
+        
+
+        }
+        .next1-inside2{
+            width: 38%;
+            height: 80%;
+        
+            position: absolute;
+           right: 120px;
+           top: 60px;
+           display: flex;
+           flex-direction: column;
+           justify-content: space-evenly;
+           align-items: start;
+
+        }
+        .img1{
+            
+            height: 70%;
+            background-image: url(../asset/image-7.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            margin-top: 80px;
+            border-radius:20px ;
+            
+        }
+        .next1-inside2 p{
+            color: #AAAAAA; 
+            font-size: 18px; 
+            margin-top: -25px; 
+            
+        }
+        .next1-inside2 h4{
+            color: #bdb8b8;
+            border-bottom: 1px solid var(--primary-color);
+            height: 30px;
+            padding-left: 20px;
+        }
+        .next1-inside2 h6{
+            color: var(--primary-color);
+            font-size: 15px;
+            width: 250px;
+            margin-top: 10px;
+        }
+        .next1-inside2 h1{
+            color: white;
+            margin-top: -15px;
+            font-size: 32px;
+            font-weight: 800;
+        }
+        .next1-inside2 button{
+            width: 35%;
+            height: 10%;
+            border-radius: 10px;
+            background-color: var(--primary-color);
+            color: #0A0A0A;
+            font-size: 15px;
+            font-weight: 800;
+        }
+        .expert{
+            width: 100%;
+            height: 450px;
+            position: absolute;
+            bottom: -450px;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: #0A0A0A;
+        }
+        .expert h4{
+            margin-bottom: -20px;
+            margin-top: 35px;
+            color:var(--primary-color);
+        }
+        .expert h1{
+            
+            margin-top: 0px;
+        }
+        .expert-inside{
+            width: 85%;
+            height: 60%;
+            
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        
+            
+        }
+        .expert-inside1{
+            width: 24%;
+            height: 90%;
+        
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: #181818;
+            border-radius: 10px;
+            transition: all 0.3s linear ;
+
+
+
+        }
+        .expert-inside1 h1{
+            font-size: 18px;
+            font-weight: 800;
+        }
+        .expert-inside1 p{
+            margin-top: -35px;
+            color: #AAAAAA;
+        }
+        .round{
+            width: 37%;
+            height: 45%;
+            
+            border-radius: 50%;
+            border: 3px solid var(--primary-color);
+            
+        }
+        .first-img{
+            background-image: url(https://plus.unsplash.com/premium_photo-1689568126014-06fea9d5d341?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cHJvZmlsZXxlbnwwfHwwfHx8MA%3D%3D);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;   
+        }
+        .second-img{
+            background-image: url(https://media.istockphoto.com/id/1418260625/photo/headshot-portrait-beautiful-african-teenage-girl-posing-standing-indoor.jpg?s=612x612&w=0&k=20&c=RRaViSHTM-PPxBH_SmXGovajB6UJ5LDxk6AHfowDYI4=);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;   
+        }
+        .third-img{
+            background-image: url(https://media.istockphoto.com/id/1682296067/photo/happy-studio-portrait-or-professional-man-real-estate-agent-or-asian-businessman-smile-for.jpg?s=612x612&w=0&k=20&c=9zbG2-9fl741fbTWw5fNgcEEe4ll-JegrGlQQ6m54rg=);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;   
+        }
+        .fourth-img{
+            background-image: url(https://static-cse.canva.com/blob/2492201/1600w-B-cRyoh7b98.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;   
+        }
+        
+        .plan{
+            width: 100%;
+            height: 900px;
+            border: 2px solid;
+            position: absolute;
+            bottom: -1350px;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #111111;
+        }
+        .plan h4{
+            color: var(--primary-color);
+            margin-top: -90px;
+            margin-bottom: 35px;
+        }
+        .plan-inside{
+            width: 70%;
+            height: 60%;
+            
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+        .plan-inside1{
+            width: 32%;
+            height: 90%;
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #181818;
+            justify-content: space-evenly;
+            border-radius: 10px;
+            position: relative;
+            transition: all 0.3s linear ;
+            
+        }
+        .plan-inside1 h4{
+            font-size: 19px;
+            font-weight: 800;
+            color: white;
+            margin-top: 20px;
+            
+        }
+        .plan-inside1 h1{
+            font-size: 40px;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-top: -35px;
+
+        }
+        .plan-inside1 h1 span{
+            font-size: 20px;
+            font-weight: 500;
+            color: #AAAAAA;
+        }
+        .plan-inside1 p{
+            font-size: 16px;
+            font-weight: 500;
+            margin-top: -40px;
+            color: #AAAAAA;
+        }
+        .plan-inside1 h5{
+            font-size: 17px;
+            font-weight: 500;
+            color: #c4c3c3;
+            
+        
+        }
+        .plan-inside1 button{
+           width: 80%;
+           height: 13%;
+           border-radius: 10px;
+           font-size: 15px;
+           font-weight: 800;
+           background-color: #181818;
+           color: var(--primary-color);
+           border: 3px solid var(--primary-color);
+        }
+        .h55{
+            width: 80%;
+            height: 40%;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: start;
+            padding-left: 10px;
+            padding-top: 10px;
+        }
+        .hrr{
+            width: 90%;
+            height: 0.5px;
+            
+            border: 1px solid #4b4444;
+            
+        }
+        #color{
+            background-color: var(--primary-color);
+            color:black
+        }
+        .last{
+            width: 100%;
+            height: 600px;
+            
+            position:absolute;
+            bottom: -1870px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: #0A0A0A;
+            /* background-color:#0A0A0A ; */
+        }
+        .last-inside{
+            width: 90%;
+            height: 50%;
+            
+            display: flex;
+           margin-top:-40px ;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .last-inside1{
+            width: 30%;
+            height: 100%;
+            
+            border-left: 8px solid var(--primary-color);
+            border-radius: 10px;
+            position: relative;
+            padding: 30px;
+            background-color: #181818;
+            transition: all 0.3s linear;
+            border: 1px solid #312c2c ;
+
+        }
+        .last-inside1 p{
+            font-size: 16px;
+            margin-top: 13px;
+            color: #888888;
+        }
+        .last h4{
+            font-size: 16.5px;
+            color: white;
+            margin-top: 40px;
+        }
+        .last h1{
+            margin-top: -60px;
+            font-size: 40px;
+            font-weight: 800;
+
+        }
+        .second-last{
+            width: 100%;
+            height: 17%;
+            
+            position: absolute;
+            bottom: -121.5%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: var(--primary-color);
+        }
+        .second-last h1{
+            font-size: 38px;
+            font-weight: 900;
+            color: #0A0A0A;
+            margin-top: 50px;
+        }
+        .second-last p{
+            font-size: 18px;
+            color: #2e2828;
+            margin-top: -30px;
+        }
+        .second-last button{
+            width: 20%;
+            height: 20%;
+            font-size: 18px;
+            font-weight: 800;
+            border-radius: 10px;
+            color: var(--primary-color);
+            background-color: #0A0A0A;
+            margin-bottom: 38px;
+
+        }
+        .final{
+            width: 100%;
+            height: 23%;
+            
+            position:absolute;
+            bottom:-144.5%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            background-color: #0A0A0A;
+
+        }
+        .final-inside{
+            width: 18%;
+            height: 60%;
+            background-color: white;
+            margin-bottom: 10px;
+            display: flex;
+            flex-direction: column;
+            background-color: #0A0A0A;
+            padding-top: 20px;
+            align-items: start;
+            justify-content: space-evenly;
+            
+
+        }
+       .multi{
+            width: 30%;
+        
+            padding-left: 80px;
+            padding-bottom: 100px;
+            padding-top: 50px;
+        
+
+        }
+        .line{
+            width: 100%;
+            
+            margin-bottom: -50px;
+            border: 1px solid #4b4444
+            
+        }
+
+        .final p{
+            color:#4b4444
+            
+        }
+        .final-inside h6{
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--primary-color);
+
+        }
+        .final-inside p{
+            font-size: 15px;
+            color:#4b4444
+        }
+        #green{
+            color: var(--primary-color);
+            
+        }
+        #whitte{
+            font-weight: 800;
+            font-size: 28px;
+        }
+        .big{
+            width: 80%;
+            height: 25%;
+            
+            position: absolute;
+            bottom: 5px;
+            left: 15px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .big-inside1{
+            width: 17%;
+            height: 72%;
+            border-radius: 50%;
+            border: 3px solid var(--primary-color);
+           
+        }
+        .big-inside2{
+            width: 70%;
+            height: 90%;
+            
+            padding-top: 5px;
+        }
+        .big-inside2 h6{
+            font-size: 17px;
+            font-weight: 800;
+            color: white;
+        }
+        .big-inside2 p{
+            font-size: 14px;
+            margin-top: -13px;
+            color: #555555;
+            font-weight: 700;
+        }
+        .last-inside1 h5{
+            font-size: 20px;
+            color: var(--primary-color);
+        }
+        .big1{
+            margin-bottom:40px ;
+        }
+        .most{
+            width: 50%;
+            height: 7%;
+            
+            position: absolute;
+            top: -17px;
+            font-size: 13px;
+            text-align: center;
+            padding-top: 5px;
+            font-weight: 800;
+            background-color: var(--primary-color);
+            border-radius: 20px;
+            
+        }
+        .once{
+             background-image: url(https://t3.ftcdn.net/jpg/06/99/46/60/360_F_699466075_DaPTBNlNQTOwwjkOiFEoOvzDV0ByXR9E.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        .twice{
+             background-image: url(https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?cs=srgb&dl=pexels-olly-733872.jpg&fm=jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        .thrice{
+             background-image: url(https://t4.ftcdn.net/jpg/06/08/55/73/360_F_608557356_ELcD2pwQO9pduTRL30umabzgJoQn5fnd.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        span{
+            color: var(--primary-color);
+            font-weight: 800;
+            margin-right: 10px;
+        }
+        #down1:hover{
+            opacity: 50%;
+            transform: translateY(2%);
+        }
+        #down2:hover{
+            border: 3px solid var(--primary-color);
+            color: var(--primary-color);
+            transform: translateY(2%);
+
+        }
+        .one:hover{
+            border: 2px solid var(--primary-color);
+            transform: translatey(3%);
+            
+        }
+        #get:hover{
+           opacity: 70%;
+        }
+        .expert-inside1:hover{
+            border: 2px solid var(--primary-color);
+            transform: translatey(3%);
+
+        }
+        .plan-inside1:hover{
+            border: 2px solid var(--primary-color);
+            transform: translatey(3%);
+
+        }
+        nav button:hover{
+            opacity: 70%;
+            color: rgb(107, 247, 107);
+        }
+        .right:hover{
+            background-color: var(--primary-color);
+            color: #0A0A0A;
+        }
+        .plan-inside1 button:hover{
+            background-color: var(--primary-color);
+            color: #0A0A0A;
+        }
+        .last-inside1:hover{
+            transform: translateY(3%);
+        }
+        .second-last button:hover{
+            opacity: 80%;
+        }
+        
+
+
+
+
+
+
+            
+    
+        
+        
+    
+       
+       
+    </style>
+</head>
+<body><section>
+    <header>
+        <aside>
+             <span id="color1">Fit</span><span id="color2">Life</span>
+        </aside>
+        <nav>
+            <ul>
+                <li><a href=""> Home</a></li>
+                <li><a href=""> Programs</a></li>
+                <li><a href=""> Pricing</a></li>
+                <li><a href=""> Trainers</a></li>
+                
+            </ul>
+            <button >Join Now</button>
+        </nav>
+    </header>
+</section>
+<main>
+    <article>
+    <button id="top">💪#1 Fitenss Studio in the City</button>
+    <h1 id="white">Transform Your <br>
+    <span id="green">Body & Mind </span><br >
+      Starting Today</h1>
+    <h3>Expert-led fitness programs, top-of-the-line equipment, and a <br> community that keeps you motivated every single day.</h3>
+    <span id="next"><button id="down1">View Programs</button>
+    <button id="down2">See Pricing</button></span>
+
+    </article>
+    <aside>
+          <img src="../websitetask/imgi_1_GYM-INTERIORS-FEATURE-compressed.png" alt="">
+    </aside>
+</main>
+<footer>
+    <div class="plus">
+        <h1>2,500+ </h1>
+        <p>Active Members</p>
+    </div>
+<div class="plus">
+    <h1>15+ </h1>
+    <p>Expert Trainers</p>
+</div>
+
+<div class="plus">
+    <h1>20+ </h1>
+    <p>Programs Available</p>
+</div>
+<div class="plus">
+    <h1>10 Yrs</h1>
+    Of Excellence
+</div>
+
+</footer>
+<div class="section">
+    <h3>WHAT WE OFFER</h3>
+    <h1>Our Fitness Programs</h1>
+          <div class="fit-images">
+            <div class="one">
+                <div class="fit-images-inside fe">
+                    
+                </div>
+                <div class="text-inside">
+                    <button class="left">Strength</button>
+                    <h1>Weight Training</h1>
+                    <p>Build muscle mass and increase strength with <br> guided weight training programs.</p>
+                    <h3>5 days/week</h3>
+                    <button class="right">Join Now</button>
+                </div>
+            </div>
+            <div class="one">
+                <div class="fit-images-inside se">
+                    
+                </div>
+                <div class="text-inside">
+                    <button class="left">Flexibility</button>
+                    <h1>Yoga & Meditation </h1>
+                    <p>Improve flexibility, reduce stress, and find <br> balance with expert yoga sessions.</p>
+                    <h3>Daily</h3>
+                    <button class="right">Join Now</button>
+                </div>
+
+            </div>
+            <div class="one">
+                <div class="fit-images-inside th">
+                    
+                </div>
+                <div class="text-inside">
+                    <button class="left">Cardio</button>
+                    <h1> Cardio & HIIT</h1>
+                    <p>Burn fat fast with our high-intensity cardio and <br> interval training sessions.</p>
+                    <h3>3 days/week</h3>
+                    <button class="right">Join Now</button>
+                </div>
+
+            </div>
+            <div class="one">
+                <div class="fit-images-inside fo">
+                
+                </div>
+                <div class="text-inside">
+                    <button class="left">Dance</button>
+                    <h1>Zumba Classes</h1>
+                    <p>Have fun while working out! Zumba combines <br> dance and fitness in one class.</p>
+                    <h3>4 days/week</h3>
+                    <button class="right">Join Now</button>
+                </div>
+
+            </div>
+            <div class="one">
+                <div class="fit-images-inside fi">
+                    
+                </div>
+                <div class="text-inside">
+                    <button class="left">Combat</button>
+                    <h1>Boxing Fitness</h1>
+                    <p>Improve coordination and build full-body<br> strength through boxing workouts.</p>
+                    <h3>3 days/week</h3>
+                    <button class="right">Join Now</button>
+                   
+                </div>
+
+            </div>
+            <div class="one">
+                <div class="fit-images-inside si">
+                    
+                </div>
+                <div class="text-inside">
+                    <button class="left">Nutrition</button>
+                    <h1>Diet & Nutrition</h1>
+                    <p>Get a customized meal plan from our certified <br> nutritionist to support your goals.</p>
+                    <h3>1-on-1</h3>
+                    <button class="right">Join Now</button>
+                </div>
+
+            </div>
+
+          
+</div>
+<div class="next1">
+    <div class="next1-inner">
+        <div class="next1-inside">
+            <div class="img1"></div>
+        </div>
+    <div class="next1-inside2">
+        <h6>WHY  FITLIFE?</h6>
+        <h1>We Build More Than Just Bodies</h1>
+        <p>FitLife is not just a gym — it's a community of motivated people <br> working toward a healthier life. Our certified trainers, premium <br> equipment, and clean facilities make us the top choice in the city.</p> 
+        <p>Whether you're just starting or a seasoned athlete, we have the <br> perfect program to help you reach your goals.</p>
+        <h4><span>✓</span>State-of-the-art equipment updated every year</h4>
+        
+        <h4><span>✓</span>Certified personal trainers available 7 days a week</h4>
+        
+        <h4><span>✓</span>Separate zones for cardio, weights, and yoga</h4>
+        
+        <h4><span>✓</span>Separate zones for cardio, weights, and yoga</h4>
+        <button id="get">Get a Free Trial</button>
+    </div>
+    </div>
+</div>
+<div class="expert">
+    <h4>THE  EXPERTS</h4>
+    <h1>Our Expert Trainers</h1>
+    <div class="expert-inside">
+        <div class="expert-inside1">
+            <div class="round first-img">
+                
+            </div>
+            <h1>Akash Verma</h1>
+            <p>Strength & Conditioning</p>
+        </div>
+        <div class="expert-inside1">
+            <div class="round second-img"></div>
+            <h1>Neha Singh</h1>
+            <p>Yoga & Meditation</p>
+        </div>
+        <div class="expert-inside1">
+            <div class="round third-img"></div>
+            <h1>Ravi Kumar</h1>
+            <p>Boxing & HIIT</p>
+        </div>
+        <div class="expert-inside1">
+            <div class="round fourth-img"></div>
+            <h1>Sonia Patel</h1>
+            <p>Zumba & Dance</p>
+        </div>
+
+    </div>
+</div>
+<div class="plan">
+    <h4>MEMBERSHIP PLANS</h4>
+    <h1>Simple, Clear Pricing</h1>
+    <div class="plan-inside">
+        <div class="plan-inside1">
+            <h4>Basic</h4>
+            <h1>$999 <span>/month</span></h1>
+            <p>Perfect for beginners</p>
+            <div class="h55">
+            <h5><span>✓</span>Access to gym floor</h5>
+           <div class="hrr"> </div>
+            <h5><span>✓</span>Cardio equipment</h5>
+            <div class="hrr"> </div>
+            <h5><span>✓</span>Locker room access</h5>
+            <div class="hrr"> </div>
+            <h5><span>✓</span>1 group class/month</h5>
+            </div>
+            <button>Get Started</button>
+
+        </div>
+        <div class="plan-inside1">
+            <div class="most">⭐Most Popular</div>
+            <h4>Pro</h4>
+            <h1>$1,799 <span>/month</span></h1>
+            <p>Best for serious fitness</p>
+            <div class="h55">
+            <h5><span>✓</span>All Basic features</h5>
+            <div class="hrr"> </div>
+            <h5><span>✓</span>Unlimited group classes</h5>
+            <div class="hrr"> </div>
+            <h5><span>✓</span>Personal trainer (2x/week)</h5>
+            <div class="hrr"> </div>
+            <h5><span>✓</span>Nutrition consultation</h5>
+            </div>
+            <button id="color">Get Started</button>
+        </div>
+        <div class="plan-inside1">
+            <h4>Elite</h4>
+            <h1>$2,999 <span>/month</span></h1>
+            <p>For maximum results</p>
+            <div class="h55">
+            <h5><span>✓</span>All Pro features</h5>
+            <div class="hrr"> </div>
+            <h5><span>✓</span>Daily personal training</h5>
+            <div class="hrr"> </div>
+            <h5><span>✓</span>Custom meal plan</h5>
+            <div class="hrr"> </div>
+            <h5><span>✓</span>Priority booking</h5>
+            </div>
+            <button>Get Started</button>
+        </div>
+    </div>
+
+</div>
+<div class="last">
+    <h4>MEMBER REVIEWS</h4>
+    <h1>What Our Member Say</h1>
+    <div class="last-inside">
+        <div class="last-inside1">
+            <h5>★★★★★
+
+            </h5>
+            <p>"I lost 12kg in 4 months with FitLife! The <br><br>trainers are amazing and always keep <br><br>
+                 you motivated. Best gym I've ever been <br><br>to."</p>
+            <div class="big">
+                <div class="big-inside1 once"></div>
+                <div class="big-inside2">
+                    <h6>Raj Malhotra</h6>
+                    <br>
+                    <p>Pro Member, 6 months</p>
+                </div>
+            </div>
+         </div>
+        <div class="last-inside1">
+            <h5>★★★★★
+
+            </h5>
+            <p>"The yoga classes are incredible! |sleep <br><br>better,feel less stressed, and my flexibility <br><br>
+                 has improved so much since joining."</p>
+            <div class="big big1">
+                <div class="big-inside1 twice"></div>
+                <div class="big-inside2">
+                    <h6>Anita Patel</h6>
+                    <br>
+                    <p>Basic Member, 1 year</p>
+                </div>
+            </div>
+        </div>
+        <div class="last-inside1">
+            <h5>★★★★★
+
+            </h5>
+            <p>"Clean facilities,friendly staff, and <br><br>excellent equipment. The Elite plan is<br><br>
+                 worth every penny. highly recommend<br><br>FitLife!"</p>
+            <div class="big">
+                <div class="big-inside1 thrice"></div>
+                <div class="big-inside2">
+                    <h6>Varun Shah</h6>
+                    <br>
+                    <p>Elite Member, 8 months</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<div class="second-last">
+    <h1>Start Your Fitness Journey Today!</h1>
+    <p>Get Your first week free. No credit car required. Cancel anytime</p>
+    <button>Claim Free Trial</button>
+</div>
+<div class="final">
+    <div class="final-inside multi">
+        <h1> <span id="whitte">Fit<span id="green">Life</span></span></h1>
+        <p>The city's premier fitness studio. Helping 2,500+ <br>members transform their health since 2015.</p>
+    </div>
+    <div class="final-inside">
+        <h6>PROGRAMS</h6>
+        <p>Weight Training</p>
+
+        <p>Yoga</p>
+        <p>Cardio & HIIT</p>
+        <p>Zumba</p><br>
+
+
+    </div>
+    <div class="final-inside">
+         <h6>COMPANY</h6>
+        <p>About us </p>
+
+        <p>Our Trainers</p>
+        <p> Blog</p>
+        <p>Contact</p><br>
+    </div>
+    <div class="final-inside">
+         <h6>SUPPORT</h6>
+        <p> FAQ</p>
+
+        <p>Membership</p>
+        <p>Privacy Policy & HIIT</p>
+        <p>Terms</p><br>
+    </div>
+    <div class="line"></div>
+    <p>@2026 Fitlife Studio. All rights reserved 💪</p>
+
+</div>
+</body>
+</html>
